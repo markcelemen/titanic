@@ -12,6 +12,7 @@ Predicting passenger survival for the [Kaggle Titanic Competition](https://www.k
 | **Random Forest** | `submission_rf.csv` | **0.76076** |
 | **Gradient Boosting** | `submission_gb.csv` | 0.75358 |
 | **Support Vector Classifier (SVC)** | `submission_svc.csv` | 0.73444 |
+| **XGBoost** | `submission_xgb.csv` | 0.74401 |
 
 ## Features Used
 
